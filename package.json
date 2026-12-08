@@ -26,13 +26,13 @@
     "verify": "npm run check && npm test"
   },
   "peerDependencies": {
-    "@earendil-works/pi-coding-agent": "1.4.0"
+    "@earendil-works/pi-coding-agent": "1.8.0"
   },
   "overrides": {
     "undici": "8.12.3"
   },
   "devDependencies": {
-    "@earendil-works/pi-coding-agent": "1.4.0",
+    "@earendil-works/pi-coding-agent": "1.8.0",
     "@types/node": "26.6.5",
     "typescript": "7.0.2"
   },
